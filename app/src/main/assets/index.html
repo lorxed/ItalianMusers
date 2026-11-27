@@ -61,7 +61,7 @@ h1{margin:30px 0 0;font-size:32px;line-height:1.15;font-weight:600;text-wrap:bal
 .go span{display:block;width:100%;text-align:center;font:600 16px 'IBM Plex Mono',monospace;letter-spacing:.24em;text-indent:.24em}
 .btn.ghost{background:transparent;border:1px solid var(--ink);color:var(--ink);margin-top:12px}
 .mark{display:block;align-self:center;width:110px;height:205px;margin-top:44px}
-.center{text-align:center}
+.center{text-align:center}.follow{margin:20px 0 0;font:14px 'IBM Plex Mono',monospace;letter-spacing:.04em;color:var(--mute)}.follow b{color:var(--red2);font-weight:600}
 .change{align-self:center;margin-top:14px;min-height:44px;padding:0 18px;border:1px solid var(--line);background:rgba(20,21,25,.8);color:var(--ink);font:13px 'IBM Plex Mono',monospace;letter-spacing:.08em;cursor:pointer}
 .change:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .when{margin-top:22px;text-align:center;color:var(--mute)}
@@ -172,7 +172,7 @@ const views = {
     '<button class="change" data-go="prato">Cambia prato o lato</button><div class="grow"></div>' +
     '<div class="notes"><span>La luminosità la alza l\'app. Tu tieni il braccio alto, schermo verso il palco.</span><span>Puoi avviarla quando vuoi: si aggancia da sola al punto giusto, insieme agli altri.</span><span>Per il test: tutti i telefoni devono avere data e ora automatiche attive.</span></div>',
   fine: () => '<div class="top"><span class="freq mono" style="text-align:left">// SIGNAL SENT</span><span class="freq mono">TARGET: MUSE</span></div>' + MARK +
-    '<h1 class="center">Grazie, Lucca.</h1><p class="lead center">Il segnale è arrivato al palco. Al prossimo momento della fan action riapri l\'app e premi Avvia: si sincronizza da sola con tutti gli altri.</p>' +
+    '<h1 class="center">Grazie, Lucca.</h1><p class="lead center">Il segnale è arrivato al palco, grazie ad ognuno di voi che ha preso parte a questa iniziativa.</p><p class="follow center">Seguite la pagina <b>@italian.musers</b></p>' +
     '<div class="grow"></div>' + WAVE + '<button class="btn" id="start">Riavvia l\'animazione</button><button class="btn ghost" data-go="home">Torna all\'inizio</button>'
 };
 
