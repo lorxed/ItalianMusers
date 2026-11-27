@@ -33,7 +33,7 @@ public class MainActivity extends Activity {
         s.setJavaScriptEnabled(true);
         s.setDomStorageEnabled(true);
         s.setMediaPlaybackRequiresUserGesture(false);
-        web.addJavascriptInterface(new Bridge(), "Android");
+        web.addJavascriptInterface(new Bridge(), "Android"); web.setWebViewClient(new android.webkit.WebViewClient() { @Override public boolean shouldOverrideUrlLoading(WebView view, android.webkit.WebResourceRequest request) { android.net.Uri u = request.getUrl(); if ("file".equals(u.getScheme())) return false; try { startActivity(new android.content.Intent(android.content.Intent.ACTION_VIEW, u)); } catch (Exception e) { } return true; } });
         setContentView(web);
         web.loadUrl("file:///android_asset/index.html");
     }
